@@ -4,6 +4,10 @@ A Web Audio visualizer with a built-in synth, so there is something to look at b
 
 Four styles: radial bars around a pulsing core, classic spectrum bars, mirrored bars, and a raw waveform. Volume and sensitivity sliders, plus four oscillator waveforms for the synth keys.
 
+Everything is one `index.html` using the Web Audio analyser and canvas. No libraries.
+
 Built by Shimran Alam.
+
+Play: https://shimrana00-ux.github.io/audio-visualizer/
 
 ![Audio Visualizer demo](demo.svg)
